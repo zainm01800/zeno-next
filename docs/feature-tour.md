@@ -28,6 +28,8 @@ Use **Chat** for standalone questions, comparisons and explanations. Answers can
 
 Use **Projects** to work with a Mac folder. Its conversation keeps the work together and **History** helps you find earlier requests. Open **Workbench** to look at files, changes and browser previews alongside the conversation.
 
+Click **Projects** or **Chats** in the sidebar to open its full page. Use the chevron beside either heading to expand or collapse its list. The lists scroll independently, and Zeno remembers which sections you collapsed.
+
 The access menu lives in the project composer. Use **Plan only** to start with an explanation, or choose **Edit files** when you want the connected model to make changes. Available tools depend on the model and access you select. If Zeno asks for approval, review the action before allowing it.
 
 ![Project conversation with the Workbench file browser open beside it](../screenshots/project-workbench.png)

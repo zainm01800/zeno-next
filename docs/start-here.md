@@ -4,9 +4,9 @@
 
 ## First launch
 
-Zeno Next Preview 1 runs on an **Apple silicon Mac** with **macOS 13 or later**. Check **Apple menu → About This Mac** if you’re unsure which chip or macOS version you have.
+Zeno Next Preview 2 runs on an **Apple silicon Mac** with **macOS 13 or later**. Check **Apple menu → About This Mac** if you’re unsure which chip or macOS version you have.
 
-1. [Download Zeno Next for Mac](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.1/Zeno-Next-macOS-arm64.zip).
+1. [Download Zeno Next for Mac](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.2/Zeno-Next-macOS-arm64.zip).
 2. Double-click the ZIP in **Downloads**, then drag **Zeno Next** into **Applications**.
 3. Open the app from **Applications**. Choose **Explore Zeno** or **Connect a model**.
 

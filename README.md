@@ -4,9 +4,9 @@
 
 Describe a job, review the plan and run it with new files whenever you need it. Each run leaves a receipt with its inputs, outputs and anything that still needs your attention.
 
-[**Download Zeno Next for Mac**](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.1/Zeno-Next-macOS-arm64.zip) · [Quick start](docs/start-here.md) · [Feature tour](docs/feature-tour.md)
+[**Download Zeno Next for Mac**](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.2/Zeno-Next-macOS-arm64.zip) · [Quick start](docs/start-here.md) · [Feature tour](docs/feature-tour.md)
 
-Preview 1 · Apple silicon (M1 or newer) · macOS 13 or later
+Preview 2 · Apple silicon (M1 or newer) · macOS 13 or later
 
 ![Zeno Next turns a short brief into a job plan with deliverables and checks](screenshots/job-plan.png)
 
