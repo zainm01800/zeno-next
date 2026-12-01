@@ -1,23 +1,21 @@
 # Zeno Next for macOS
 
-This repository hosts the installer and release downloads for Zeno Next. Zeno Next is a Mac workspace for AI chats, projects, jobs and personal tools.
+Zeno Next is a Mac workspace for AI chats, projects, jobs and personal tools.
 
-## Availability
+[**Download Zeno Next for Mac**](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.1/Zeno-Next-macOS-arm64.zip)
 
-The download will appear under [Releases](https://github.com/zainm01800/zeno-next/releases) once the first signed and notarized build is ready. The installer requires macOS 13 or later on Apple silicon.
+Preview 1 · Apple silicon (M1 or newer) · macOS 13 or later
 
-## Install from Terminal
+## Install the preview
 
-Download the installer, then run it.
+1. Double-click the downloaded ZIP.
+2. Drag **Zeno Next** into your **Applications** folder and open it.
+3. Choose **Explore Zeno** to start with an empty workspace, or **Connect a model** to set up chat.
 
-```sh
-installer="$(mktemp -t zeno-next-install)" &&
-  curl --proto '=https' -fsSL https://raw.githubusercontent.com/zainm01800/zeno-next/main/install.sh -o "$installer" &&
-  /bin/bash "$installer"
-```
+This preview is distributed before Apple notarisation. If macOS shows an unverified-developer alert, it may offer **Open Anyway** in **System Settings → Privacy & Security** after you first try to open the app. [Apple’s first-launch guidance](https://support.apple.com/en-gb/102445)
 
-The installer checks the download hash and Apple notarization before copying the app to Applications in your home folder.
+## Start using Zeno
 
-## Getting started
+Files, notes and local widgets work without an AI account. To chat, connect your own OpenRouter account for Free Auto, connect a compatible local model, or add a supported provider API key.
 
-Open Zeno Next and choose **Explore Zeno** to organise files and notes or create local tools without an account. To chat with AI, connect your own OpenRouter account for Free Auto, connect a compatible local model, or add a supported provider API key. Free cloud models have provider rate limits. Local model capabilities vary.
+[Release notes and checksum](https://github.com/zainm01800/zeno-next/releases/tag/v3.0.0-preview.1)
