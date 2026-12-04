@@ -4,10 +4,10 @@
 
 ## First launch
 
-Zeno Next Preview 2 runs on an **Apple silicon Mac** with **macOS 13 or later**. Check **Apple menu → About This Mac** if you’re unsure which chip or macOS version you have.
+Zeno Preview 3 runs on an **Apple silicon Mac** with **macOS 13 or later**. Check **Apple menu → About This Mac** if you’re unsure which chip or macOS version you have.
 
-1. [Download Zeno Next for Mac](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.2/Zeno-Next-macOS-arm64.zip).
-2. Double-click the ZIP in **Downloads**, then drag **Zeno Next** into **Applications**.
+1. [Download Zeno for Mac](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.3/Zeno-Next-macOS-arm64.zip).
+2. Double-click the ZIP in **Downloads**, then drag **Zeno** into **Applications**.
 3. Open the app from **Applications**. Choose **Explore Zeno** or **Connect a model**.
 
 If macOS reports that the developer can’t be verified, go to **System Settings → Privacy & Security** after the first launch attempt. If **Open Anyway** appears and you trust this copy, select it and follow the Mac’s prompt. This is an exception for the app. [Apple’s first-launch guidance](https://support.apple.com/en-gb/102445)
@@ -34,9 +34,9 @@ Model and tool support vary by connection. Cloud providers receive the prompts a
 
 ## Update to a new version
 
-1. Quit Zeno Next.
+1. Quit Zeno.
 2. Open [GitHub Releases](https://github.com/zainm01800/zeno-next/releases), download the newest preview ZIP and unzip it.
-3. Drag the new **Zeno Next** into **Applications** and choose **Replace**, then reopen it.
+3. Drag the new **Zeno** into **Applications** and choose **Replace**, then reopen it.
 
 Your chats, settings and saved tools live in a separate profile on your Mac. Replacing the app keeps that profile. macOS may ask you to approve the new preview on its first launch.
 

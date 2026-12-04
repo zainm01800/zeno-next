@@ -4,7 +4,7 @@ export LC_ALL=C
 
 release='https://github.com/zainm01800/zeno-next/releases/latest/download'
 asset='Zeno-Next-macOS-arm64.zip'
-bundle='Zeno Next.app'
+bundle='Zeno.app'
 bundle_id='app.zeno.desktop.next'
 
 fail() { printf '%s\n' "$*" >&2; exit 1; }
@@ -66,8 +66,8 @@ assessment="$(/usr/sbin/spctl --assess --type execute --verbose=4 "$candidate" 2
 [[ "$assessment" == *'source=Notarized Developer ID'* ]] ||
   fail 'This release is missing Apple notarization.'
 
-if /usr/bin/pgrep -x 'Zeno Next' >/dev/null; then
-  fail 'Quit Zeno Next before installing or updating it.'
+if /usr/bin/pgrep -x 'Zeno' >/dev/null; then
+  fail 'Quit Zeno before installing or updating it.'
 fi
 if [[ -e "$target" || -L "$target" ]]; then
   [[ -d "$target" && ! -L "$target" && "$(id_of "$target")" == "$bundle_id" ]] ||
