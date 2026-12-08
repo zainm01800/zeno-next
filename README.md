@@ -2,7 +2,7 @@
 <h1 align="center">Zeno</h1>
 <p align="center"><b>One calm place on your Mac for everything you ask AI to do.</b><br>
 Chat, work on your files, hand things to an assistant, and repeat the jobs you do every week.</p>
-<p align="center"><a href="https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.15/Zeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a></p>
+<p align="center"><a href="https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.16/Zeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a></p>
 <p align="center"><sub>Preview 8 · Apple silicon (M1 or newer) · macOS 13 or later</sub></p>
 
 ![Today in Zeno: ask anything, a short set-up list and your pinned tools](screenshots/today.png)
@@ -35,7 +35,7 @@ A short welcome, a five-stop tour you can skip, and a set-up list that ticks its
 
 ## Install
 
-1. [Download the DMG](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.15/Zeno-macOS-arm64.dmg) and open it.
+1. [Download the DMG](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.16/Zeno-macOS-arm64.dmg) and open it.
 2. Drag **Zeno** onto **Applications**.
 3. Open Zeno. This preview isn't notarised by Apple yet, so if macOS blocks it, go to **System Settings → Privacy & Security** and press **Open Anyway** (once).
 
