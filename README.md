@@ -1,32 +1,48 @@
-# Zeno Next
+<p align="center"><img src="screenshots/icon.png" width="96" alt=""></p>
+<h1 align="center">Zeno</h1>
+<p align="center"><b>One calm place on your Mac for everything you ask AI to do.</b><br>
+Chat, work on your files, hand things to an assistant, and repeat the jobs you do every week.</p>
+<p align="center"><a href="https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.8/Zeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a></p>
+<p align="center"><sub>Preview 8 · Apple silicon (M1 or newer) · macOS 13 or later</sub></p>
 
-**A Mac workspace for work you do more than once.**
+![Today in Zeno: ask anything, a short set-up list and your pinned tools](screenshots/today.png)
 
-Describe a job, review the plan and run it with new files whenever you need it. Each run leaves a receipt with its inputs, outputs and anything that still needs your attention.
+## Orbit, your assistant
 
-[**Download Zeno Next for Mac**](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.7/Zeno-Next-macOS-arm64.zip) · [Quick start](docs/start-here.md) · [Feature tour](docs/feature-tour.md)
+One ongoing conversation you can type or talk to. Hand it work and follow it under **Now**, and check what it knows at any time.
 
-Preview 3 · Apple silicon (M1 or newer) · macOS 13 or later
+![Orbit answering a request to plan the week](screenshots/orbit.png)
 
-![Zeno Next turns a short brief into a job plan with deliverables and checks](screenshots/job-plan.png)
+## Chats and projects
 
-*Screenshots show the app with sample data. Your workspace starts empty.*
-
-## What you can do
-
-| Area | What it’s for |
+| Ask anything | Work on a folder |
 | --- | --- |
-| [Jobs and automations](docs/feature-tour.md#jobs-and-automations) | Compare quotes, summarise a batch of documents or repeat a checklist. Start a job when you have new inputs, or set an automation to run on a schedule. |
-| [Chat and projects](docs/feature-tour.md#chat-and-projects) | Ask a quick question in Chat. Open a project folder to keep a conversation, files and a Workbench preview together. |
-| [Apps and widgets](docs/feature-tour.md#apps-and-widgets) | Build a watchlist, timer or checklist for how you work. Preview edits and pin useful tools where you can reach them. |
-| [Today and Files](docs/feature-tour.md#today-and-files) | See what needs you, open finished runs, and find the files and notes you’ve saved. |
+| ![A chat comparing three venues in a table](screenshots/chat.png) | ![A project chat showing its thinking and updates as it changes a website](screenshots/project.png) |
 
-## Install the preview
+## Jobs and tools
 
-Download and unzip the file, drag **Zeno** into **Applications**, then open it. Choose **Explore Zeno** to look around, or **Connect a model** to set up chat.
+| Repeat work | Your own small tools |
+| --- | --- |
+| ![Jobs, with three starter routines switched off](screenshots/jobs.png) | ![Tools: starter apps and widgets](screenshots/tools.png) |
 
-This preview is distributed before Apple notarisation. After the first launch attempt, macOS may offer **Open Anyway** in **System Settings → Privacy & Security** if it shows an unverified-developer alert. [First-launch instructions](docs/start-here.md#first-launch)
+## Easy to start
 
-Files, notes, widgets and local reminders work without a model. Bring your own OpenRouter account, API connection or compatible local model when you’re ready to chat. [Model setup and first things to try](docs/start-here.md#choose-a-model)
+A short welcome, a five-stop tour you can skip, and a set-up list that ticks itself off.
 
-[All releases](https://github.com/zainm01800/zeno-next/releases) · [How to update](docs/start-here.md#update-to-a-new-version)
+| Welcome | Tour |
+| --- | --- |
+| ![The welcome screen](screenshots/welcome.png) | ![The first stop of the tour](screenshots/tour.png) |
+
+## Install
+
+1. [Download the DMG](https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.8/Zeno-macOS-arm64.dmg) and open it.
+2. Drag **Zeno** onto **Applications**.
+3. Open Zeno. This preview isn't notarised by Apple yet, so if macOS blocks it, go to **System Settings → Privacy & Security** and press **Open Anyway** (once).
+
+## Bring your own model
+
+Use a Claude, ChatGPT or Google plan you already have (through each company's own command-line app), an API key such as OpenRouter, or a model running on your Mac. Zeno doesn't sell model access.
+
+Your chats, files and settings are saved on your Mac. A cloud model receives what is sent to it for your request.
+
+<sub>Screenshots show sample content. A new install has none of it.</sub>
