@@ -1,37 +1,35 @@
-<p align="center"><img src="screenshots/icon.png" width="96" alt=""></p>
+<p align="center"><img src="screenshots/icon.png" width="96" alt="Zeno icon"></p>
 <h1 align="center">Zeno</h1>
 <p align="center"><b>One calm place on your Mac for everything you ask AI to do.</b><br>
-Chat, work on your files, hand things to an assistant, and repeat the jobs you do every week.</p>
+Chat, code, manage your day, and keep background jobs running — with live notifications in the top bar.</p>
 <p align="center"><a href="https://github.com/zainm01800/zeno-next/releases/download/v3.0.0-preview.21/Zeno-macOS-arm64.dmg"><b>Download for Mac (.dmg)</b></a> · <a href="docs/start-here.md">Get started</a> · <a href="docs/feature-tour.md">Feature tour</a></p>
-<p align="center"><sub>Preview 8 · Apple silicon (M1 or newer) · macOS 13 or later</sub></p>
+<p align="center"><sub>Preview 21 · Apple silicon (M1 or newer) · macOS 13 or later</sub></p>
 
-![Today in Zeno: ask anything, a short set-up list and your pinned tools](screenshots/today.png)
+![Home in Zeno: Orbit, your day, live top-bar notices, and one box to ask anything](screenshots/today.png)
 
 ## Orbit, your assistant
 
-One ongoing conversation you can type or talk to. Hand it work and follow it under **Now**, and check what it knows at any time.
+One ongoing conversation you can message anytime. Hand Orbit tasks to look after in the background, track what is running under **Orbit now**, and get notified in the top bar when something finishes or needs you.
 
-![Orbit answering a request to plan the week](screenshots/orbit.png)
+![Orbit: your personal assistant with background tasks and quiet hours](screenshots/orbit.png)
 
-## Chats and projects
+## Chats, projects, and areas
 
-| Ask anything | Work on a folder |
+| Work on a project | Dedicated areas |
 | --- | --- |
-| ![A chat comparing three venues in a table](screenshots/chat.png) | ![A project chat showing its thinking and updates as it changes a website](screenshots/project.png) |
+| ![A project chat in Shelf Ledger with model picker and Plan only mode](screenshots/chat.png) | ![Work area with deadlines, weekly goals, and calendar](screenshots/areas.png) |
 
-## Jobs and tools
+- **Projects & Coding:** Work in your local folders with **Plan only** mode, mid-chat model switching, live file/diff views, and verified test summaries.
+- **Areas:** Switch between **Zeno**, **Money**, **Work**, and **Life** from the top-left menu for budgets, deadlines, goals, and habits.
 
-| Repeat work | Your own small tools |
+## Tools, places, and settings
+
+| Build your own tools | Make it yours |
 | --- | --- |
-| ![Jobs, with three starter routines switched off](screenshots/jobs.png) | ![Tools: starter apps and widgets](screenshots/tools.png) |
+| ![Tools page with built-in Notes, Browser, and Mail plus Make a tool](screenshots/tools.png) | ![Zeno Appearance settings: Charcoal, Midnight Blue, and Light themes](screenshots/settings.png) |
 
-## Easy to start
-
-A short welcome, a five-stop tour you can skip, and a set-up list that ticks itself off.
-
-| Welcome | Tour |
-| --- | --- |
-| ![The welcome screen](screenshots/welcome.png) | ![The first stop of the tour](screenshots/tour.png) |
+- **Tools & Places:** Built-in **Notes**, **Browser**, and **Mail**, plus custom tools you create in plain words and place across the left column, Menu bar, Mac Notch, Desktop, and Dock.
+- **Themes & Controls:** Choose Charcoal, Midnight Blue, or Light, customize text size, and manage approvals and privacy in Settings.
 
 ## Install
 
@@ -41,8 +39,8 @@ A short welcome, a five-stop tour you can skip, and a set-up list that ticks its
 
 ## Bring your own model
 
-Use a Claude, ChatGPT or Google plan you already have (through each company's own command-line app), an API key such as OpenRouter, or a model running on your Mac. Zeno doesn't sell model access.
+Use an API key such as OpenRouter, a local model on your Mac (e.g. Ollama), or supported CLI plans. Zeno doesn't sell model access.
 
-Your chats, files and settings are saved on your Mac. A cloud model receives what is sent to it for your request.
+Your chats, files, and settings are saved on your Mac. A cloud model receives only what is sent to it for your request.
 
-<sub>Screenshots show sample content. A new install has none of it.</sub>
+<sub>Screenshots show sample content. A new install starts clean.</sub>
